@@ -5,7 +5,7 @@ Tool access requires a team token distributed by the operator and a KeyPool
 OAuth connection with selected service permissions. No payment is required.
 
 For general help and bug reports, open an issue at
-[liuwen/keypool-plugins](https://github.com/liuwen/keypool-plugins/issues).
+[nextexcite/keypool-plugins](https://github.com/nextexcite/keypool-plugins/issues).
 Include the client, plugin version, tool name, and a value-free error summary.
 Never post tokens, private file links, confidential data, or personal data.
 

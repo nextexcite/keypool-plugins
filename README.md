@@ -5,7 +5,7 @@ KeyPool connects ChatGPT and Codex to search, extraction, speech, subtitle, and 
 ## Install in Codex
 
 ```sh
-codex plugin marketplace add liuwen/keypool-plugins
+codex plugin marketplace add nextexcite/keypool-plugins
 codex plugin add keypool@keypool-team
 ```
 
@@ -31,7 +31,7 @@ The bundled `keypool` skill explains provider selection, job polling, source att
 
 This repository is a public catalog and plugin package. It contains no credential values, Worker deployment configuration, or server runtime code. Cloudflare hosts the MCP server and OAuth consent flow. Public access to these files does not grant permission to run tools; each connection needs a valid KeyPool team token and selected service scopes.
 
-The current package is version `0.1.4`. `release.json` records its file, skill-resource, and tool-contract hashes. The release provides `keypool-portable.zip` and `keypool-agents-api.zip`. The Agents API route requires the calling application to complete KeyPool OAuth and supply a short-lived MCP access token as `KEYPOOL_MCP_ACCESS_TOKEN`; the parent team token is not an MCP bearer token. The export format has been checked locally; a live Agents API session has not been tested. See the [Agents API plugin guide](https://developers.openai.com/api/docs/guides/agents-api/tools/plugins) for loading the ZIP.
+The current package is version `0.1.7`. `release.json` records its file, skill-resource, and tool-contract hashes. The release provides `keypool-portable.zip` and `keypool-agents-api.zip`. The Agents API route requires the calling application to complete KeyPool OAuth and supply a short-lived MCP access token as `KEYPOOL_MCP_ACCESS_TOKEN`; the parent team token is not an MCP bearer token. The export format has been checked locally; a live Agents API session has not been tested. See the [Agents API plugin guide](https://developers.openai.com/api/docs/guides/agents-api/tools/plugins) for loading the ZIP.
 
 Access is distributed by the operator; there are no payments or public self-service enrollment. See [support](docs/SUPPORT.md), [privacy](docs/PRIVACY.md), and [terms](docs/TERMS.md).
 
@@ -89,7 +89,7 @@ The builder preserves the app binding byte for byte and retains native presentat
 and default-prompt metadata. It changes only native version/skill path and adds the
 canonical skill files with app-only presentation metadata. It supports the observed
 minimal app archive, rejecting other content for review. The cloud native version is
-independent of canonical/backend `0.1.4`. Account-specific bindings and ZIPs are
+independent of canonical/backend `0.1.7`. Account-specific bindings and ZIPs are
 never published here. The connection and its OAuth permissions remain unchanged.
 
 Observed on 2026-10-01: **Refresh tools** regenerated the app's downloadable archive

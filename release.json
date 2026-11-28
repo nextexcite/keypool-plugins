@@ -2,7 +2,7 @@
   "files": {
     "assets/icon.png": "a2e208a46e53ab27fb4304fb727f1859732e3923d5c52099f8fba4e4c73cce21",
     "mcp.json": "c11cdeede75b6d37c70df965f7ac2855c4d2794aa2d5a465e6858748c2b8c812",
-    "plugin.json": "74823a411c7e4cd9f6ed57a2c482c39f6355eb492ccec763168e8b0b8b7b4bae",
+    "plugin.json": "4a216aefdbee23396a165c3a8edf5f775d37dd4a5e267fb115fccf2b4b1507c5",
     "skills/keypool/SKILL.md": "38aed83dae4215497f326848574314406954cec117a66c0e20a035857e79726e",
     "skills/keypool/agents/openai.yaml": "8fb95e16f28bbf9d364067b53b00447f44027d6428577a24e444f763ff69ec57",
     "skills/keypool/references/data.md": "bed641b052616541ea2ba807eb6e55ad3459a1729d6bda047f2cce5a40596178",
@@ -22,140 +22,140 @@
   "tools": {
     "aviationstack_aircraft_types": {
       "service": "aviationstack",
-      "sha256": "da34c3016de6943d9c9227616e4fca02a97118fa3582aa0079ef55c401507a4c"
+      "sha256": "083592ae3b4d5fb526131da338d95257e1e659042579fc0210c2e524a3877685"
     },
     "aviationstack_airlines": {
       "service": "aviationstack",
-      "sha256": "d86618447996576c54b9659b45fd4d7271a1237b6d98eb0897d72da2736a5560"
+      "sha256": "3f6c6418454e67881bfe7df55ea18d8e5c364b41c1a318bc1381fba18ef849f2"
     },
     "aviationstack_airplanes": {
       "service": "aviationstack",
-      "sha256": "97a7dd52b1a73b891e000429e64fad8443c7af7c8c5eff8327eeab220e851d9b"
+      "sha256": "a41a28fff38fca5a0687951894e731f7cd02dc93edf70f55f5e5420df1271ccb"
     },
     "aviationstack_airports": {
       "service": "aviationstack",
-      "sha256": "bf335932e518bde5c907f360a7fe7a1faf7d49016f981c906890012ad813a2e2"
+      "sha256": "497e141912c391353ea8b1e4a2f8484bc5a274e5297d4599d126b1c97b31f751"
     },
     "aviationstack_cities": {
       "service": "aviationstack",
-      "sha256": "f5255dc6a8adf58c3e48a106fc2963bebe6bb27299d8be57a58a7c557cdd9540"
+      "sha256": "41a9992d89ba7eeb0d29f38ce03a5fa87efd4db703a931c6aaead00234cf5046"
     },
     "aviationstack_countries": {
       "service": "aviationstack",
-      "sha256": "b3997c687994ea8282a1d6d7efdae1cac0e02de8237b34bd501bb7f5c0bd3254"
+      "sha256": "76d04f5988e2d0ac68cf3b83313f978da894432f0b11623de061ac8d27131c65"
     },
     "aviationstack_flights": {
       "service": "aviationstack",
-      "sha256": "1388dfc9b70d383373d81debabc7f6a8188df651780753ad0cf206ed4bcb3bdc"
+      "sha256": "96e57406c2139340847e262afcbc3b0f402864bb3aed755138373bb0742b8996"
     },
     "aviationstack_taxes": {
       "service": "aviationstack",
-      "sha256": "6dcaa9a4a5640d5a1bb9cc4d42f6190d129dbfd7d9713fd0d07312d1da55f989"
+      "sha256": "6812b5429e5b4f90630edd3c32f573a5bf2edb26fc64dfcc5a89b37299432a8e"
     },
     "cartesia_list_voices": {
       "service": "cartesia",
-      "sha256": "0309ed96af05defce5ee392b6c5ac5f5d1b8b6fae2b314af8cab49c469d81616"
+      "sha256": "7aaedae26ee42b6383fe91299d06b98c61590d91d7cc668eb02fa4b0bcf6b533"
     },
     "cartesia_synthesize_speech": {
       "service": "cartesia",
-      "sha256": "03d0693a57ad6e71d574e29bb3683becf7fcf566668a7bbce036987c13efb8df"
+      "sha256": "d40a94f326467a354a02c76fa18eae998f039dc6152f3a6c5334098a284a93fe"
     },
     "deepgram_list_models": {
       "service": "deepgram",
-      "sha256": "6c558c727ac08f48446c7a20c687313ba1dc36f53ce15d0c912e22be596a87a2"
+      "sha256": "07a93f3b0c72628f2ca43b6553a84a7b2b8da23484effaae0331a70bb5d0353c"
     },
     "deepgram_synthesize_speech": {
       "service": "deepgram",
-      "sha256": "27f1552e373f2ba204bc886b3b061f9a5f1d6422bb6d35c6b307c49f826d7b4b"
+      "sha256": "a2e2512866bab95507863a6e15cc89fadd1b3a1459edb3bd92f400bf11d16338"
     },
     "exa_find_similar": {
       "service": "exa",
-      "sha256": "9aa1e0da4d29076f4c07a73060e94da50a1b46a7aba8ba31b53a7ba2bdd79d9d"
+      "sha256": "77a2388b16aa9d986359dbc1023f575449610383d33f409cace1bb3d8613409b"
     },
     "exa_get_contents": {
       "service": "exa",
-      "sha256": "31196616406164e77a5f6b9863e8919250e9e83ccd31fb5130c17fcf2b8b4d83"
+      "sha256": "9f56d6c009edc39b738ea4f7e2072315e91d4669e8003e5320df88fa94293803"
     },
     "exa_search": {
       "service": "exa",
-      "sha256": "4d650ded8f1e9f7a3807865afdfb2b005e1f855fa7e53a0a0a3ad47147dd49d6"
+      "sha256": "756bcf1dfcc261f7a131112d09993370b89089448892b26c20c67927a77f0278"
     },
     "firecrawl_extract": {
       "service": "firecrawl",
-      "sha256": "859a4c93a6b0095873787f12d1deb5a1caedfb083d069fbf3a8107c07fcd207e"
+      "sha256": "0fff33d8effa49d91a18a6b1f8b1bf1a3667c8676ff99fe698eff91f250b42e3"
     },
     "firecrawl_extract_status": {
       "service": "firecrawl",
-      "sha256": "c4028248bed089a79deb4e9ab6ad5148b08829945973125239b116c9f3677501"
+      "sha256": "378dda1d6f7f19b7f7f10ff1a9ce8891de54558433c362917ec5e96033885f04"
     },
     "firecrawl_scrape": {
       "service": "firecrawl",
-      "sha256": "ef0d5916495b9516939f547e44e215267d40448b6f2d766e21954915c3e9e33c"
+      "sha256": "b715f3f1d1590d1a187a7c435f96ddfc4f9c290ed53abbb37a2033412ced3774"
     },
     "firecrawl_scrape_status": {
       "service": "firecrawl",
-      "sha256": "f5bca7f426405fd6911c2feec461e0fe158d1f1ebc949af401cce9972f2d3402"
+      "sha256": "a4300c09e87f64b03e55d8b10dad2907c70b0cfccd435d9b368e1470acaf3e7d"
     },
     "firecrawl_search": {
       "service": "firecrawl",
-      "sha256": "24abb300b2bd096a901896c3873942d033a8b6bd30e00bfda262e9a151bc0fd5"
+      "sha256": "bc46ad2349981df532abab6cf046715fc92fbb3ab1f34aa16f3f0d1fc06e899f"
     },
     "ipapi_check_worker_egress": {
       "service": "ipapi",
-      "sha256": "5d0b947e13fdec16905564a2eeb0f11f8cb2201e2dc80fb8de713e56fcca86b9"
+      "sha256": "b27bbac4057b304d00dee5be3b44a3750872b45e9dc3e3dcc18461f13f2e4c5f"
     },
     "ipapi_lookup": {
       "service": "ipapi",
-      "sha256": "b3ad7ad73b8aa2845c983118931fac6220e9d93b8e4c83d9684c1c1c25eb53a9"
+      "sha256": "1d3e79d2ec240908ffdcbedc1c259e94127973a6224dbb94ecb143e9334e7589"
     },
     "keypool_profile": {
       "service": null,
-      "sha256": "a75a2be61638e7c6885fe6960746530f5a6ab65e92f806c22517122e4656704b"
+      "sha256": "5aa3ecb3beb1fb5ae699bf043335365d1aec63435533b4e08cc6b67109e088ea"
     },
     "opensubtitle_download_subtitle": {
       "service": "opensubtitle",
-      "sha256": "d551dee2f5dfbdfb119e9316c5a23da12535dd5dcf4ed5c4a7c251134b7c9979"
+      "sha256": "4e13d1617e89cc7510b0767f90255b2dc89adba88ec62655e780cb8a9ad72b0a"
     },
     "opensubtitle_search_subtitles": {
       "service": "opensubtitle",
-      "sha256": "4279dc3935dc912a5d8f6cbe6c315949ba77572403ff927e5fead74952235c3d"
+      "sha256": "a8117b438a27600890295796c6fdd3b28b9c90588b963bbd8f631c5f62a3007d"
     },
     "positionstack_forward": {
       "service": "positionstack",
-      "sha256": "cd0250579741645f1b85f56418782032e1f262abd7e96e1c031f1770cb3426ce"
+      "sha256": "3e44da6145729052f1f734de7d3ff12aecafd1f0ef6533d6ba88d29907234980"
     },
     "positionstack_reverse": {
       "service": "positionstack",
-      "sha256": "7ac1d44cde37e883ce0c3f82f3b16bc6828826b31930d78d385cf721a325ed89"
+      "sha256": "54137e1c588275e65a90b916a92567efab208a7cb00888f23d9d3a9ec526acb8"
     },
     "scrapestack_get": {
       "service": "scrapestack",
-      "sha256": "7c8cbf563fca8a5933ebf97bea2fa5221a82ff14b76406d328cd0df6d5589c30"
+      "sha256": "e3a0b74f53a364ce53f8b73489ebe63868d9acba9c6e5ce604b8e7f468e04425"
     },
     "serper_search": {
       "service": "serper",
-      "sha256": "97b2b72eadbae388d9b499ebaabee26dbdd5529a7a7cb1f099dec96baa765dd4"
+      "sha256": "e8243478091afb4e7cf586a2b891df3524c59bf59b72512837ca120852c6a870"
     },
     "subdl_download_subtitle": {
       "service": "subdl",
-      "sha256": "35a396b80a29784817cce391bb9ecc50c4a4a54d29274ef18bf5262714f2639b"
+      "sha256": "ec089c80bd964a3b023821f6962965094a228c66e313049c8a6bdc43c27d9fba"
     },
     "subdl_search_subtitles": {
       "service": "subdl",
-      "sha256": "4c81dc3585c8512a39921415207abe05518741ff133c2336c1f93cbbf7be7915"
+      "sha256": "2d5f53e1d1b35afc6779a2ec9a7081c1695363e5b78cb8918d8eb47461b66aee"
     },
     "tavily_extract": {
       "service": "tavily",
-      "sha256": "1ef2dbb0668bff60311a11d4611af59e6e2f0994b46886c0886ee4451266197f"
+      "sha256": "e71aff456dc6148f9aa0ecac0ec317cbf91f3d5ce983ef79b0357733575823b7"
     },
     "tavily_search": {
       "service": "tavily",
-      "sha256": "f2b9ce8596bd66e1fcd9f9143a7580720757172b9e692b243a011eeb8cc3de3f"
+      "sha256": "54770587b763163f2c5656a5ab7f9f9558519c7b923244c5914c33d6efb03405"
     },
     "weatherstack_current": {
       "service": "weatherstack",
-      "sha256": "1abf2d528a7f1ed7804e00eda49c3298e01be337c58d8cd39e6345266964bccc"
+      "sha256": "68926f507215074a622c794749ab99fb74e4e302d6a0453d3693c4c8883e4bef"
     }
   },
-  "version": "0.1.4"
+  "version": "0.1.7"
 }
